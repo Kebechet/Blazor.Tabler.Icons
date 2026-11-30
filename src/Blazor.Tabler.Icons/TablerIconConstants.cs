@@ -851,6 +851,8 @@ public static class TablerIconConstants
     public const string BracketsOff = "ti ti-brackets-off";
     public const string Braille = "ti ti-braille";
     public const string Brain = "ti ti-brain";
+    public const string BrainAi = "ti ti-brain-ai";
+    public const string BrainCircuit = "ti ti-brain-circuit";
     public const string Brand4chan = "ti ti-brand-4chan";
     public const string BrandAbstract = "ti ti-brand-abstract";
     public const string BrandAdobe = "ti ti-brand-adobe";
@@ -1643,6 +1645,7 @@ public static class TablerIconConstants
     public const string ChartDotsFilled = "tif tif-chart-dots";
     public const string ChartFunnel = "ti ti-chart-funnel";
     public const string ChartFunnelFilled = "tif tif-chart-funnel";
+    public const string ChartGantt = "ti ti-chart-gantt";
     public const string ChartGridDots = "ti ti-chart-grid-dots";
     public const string ChartGridDotsFilled = "tif tif-chart-grid-dots";
     public const string ChartHistogram = "ti ti-chart-histogram";
@@ -2155,7 +2158,9 @@ public static class TablerIconConstants
     public const string Columns2Filled = "tif tif-columns-2";
     public const string Columns3 = "ti ti-columns-3";
     public const string Columns3Filled = "tif tif-columns-3";
+    public const string ColumnsBalanced = "ti ti-columns-balanced";
     public const string ColumnsOff = "ti ti-columns-off";
+    public const string ColumnsUnbalanced = "ti ti-columns-unbalanced";
     public const string Comet = "ti ti-comet";
     public const string Command = "ti ti-command";
     public const string CommandOff = "ti ti-command-off";
@@ -2743,6 +2748,7 @@ public static class TablerIconConstants
     public const string DragDrop = "ti ti-drag-drop";
     public const string DragDrop2 = "ti ti-drag-drop-2";
     public const string Dragon = "ti ti-dragon";
+    public const string DrawbarTrailer = "ti ti-drawbar-trailer";
     public const string Drone = "ti ti-drone";
     public const string DroneOff = "ti ti-drone-off";
     public const string DropCircle = "ti ti-drop-circle";
@@ -3205,6 +3211,7 @@ public static class TablerIconConstants
     public const string FoldUp = "ti ti-fold-up";
     public const string Folder = "ti ti-folder";
     public const string FolderAi = "ti ti-folder-ai";
+    public const string FolderArrowRight = "ti ti-folder-arrow-right";
     public const string FolderBolt = "ti ti-folder-bolt";
     public const string FolderCancel = "ti ti-folder-cancel";
     public const string FolderCheck = "ti ti-folder-check";
@@ -4774,6 +4781,7 @@ public static class TablerIconConstants
     public const string Parking = "ti ti-parking";
     public const string ParkingCircle = "ti ti-parking-circle";
     public const string ParkingCircleFilled = "tif tif-parking-circle";
+    public const string ParkingFilled = "tif tif-parking";
     public const string ParkingMeter = "ti ti-parking-meter";
     public const string ParkingOff = "ti ti-parking-off";
     public const string ParkingPin = "ti ti-parking-pin";
@@ -4891,6 +4899,8 @@ public static class TablerIconConstants
     public const string PhotoCirclePlus = "ti ti-photo-circle-plus";
     public const string PhotoCode = "ti ti-photo-code";
     public const string PhotoCog = "ti ti-photo-cog";
+    public const string PhotoCompare = "ti ti-photo-compare";
+    public const string PhotoCompareFilled = "tif tif-photo-compare";
     public const string PhotoDollar = "ti ti-photo-dollar";
     public const string PhotoDown = "ti ti-photo-down";
     public const string PhotoEdit = "ti ti-photo-edit";
@@ -5395,6 +5405,7 @@ public static class TablerIconConstants
     public const string Select = "ti ti-select";
     public const string SelectAll = "ti ti-select-all";
     public const string Selector = "ti ti-selector";
+    public const string SemiTrailer = "ti ti-semi-trailer";
     public const string Send = "ti ti-send";
     public const string Send2 = "ti ti-send-2";
     public const string SendFilled = "tif tif-send";
@@ -5587,6 +5598,7 @@ public static class TablerIconConstants
     public const string Snowboarding = "ti ti-snowboarding";
     public const string Snowflake = "ti ti-snowflake";
     public const string SnowflakeOff = "ti ti-snowflake-off";
+    public const string SnowflakeSun = "ti ti-snowflake-sun";
     public const string Snowman = "ti ti-snowman";
     public const string SoccerField = "ti ti-soccer-field";
     public const string Social = "ti ti-social";
@@ -5605,6 +5617,7 @@ public static class TablerIconConstants
     public const string SortAscending2Filled = "tif tif-sort-ascending-2";
     public const string SortAscendingLetters = "ti ti-sort-ascending-letters";
     public const string SortAscendingNumbers = "ti ti-sort-ascending-numbers";
+    public const string SortAscendingOff = "ti ti-sort-ascending-off";
     public const string SortAscendingShapes = "ti ti-sort-ascending-shapes";
     public const string SortAscendingShapesFilled = "tif tif-sort-ascending-shapes";
     public const string SortAscendingSmallBig = "ti ti-sort-ascending-small-big";
@@ -5614,9 +5627,11 @@ public static class TablerIconConstants
     public const string SortDescending2Filled = "tif tif-sort-descending-2";
     public const string SortDescendingLetters = "ti ti-sort-descending-letters";
     public const string SortDescendingNumbers = "ti ti-sort-descending-numbers";
+    public const string SortDescendingOff = "ti ti-sort-descending-off";
     public const string SortDescendingShapes = "ti ti-sort-descending-shapes";
     public const string SortDescendingShapesFilled = "tif tif-sort-descending-shapes";
     public const string SortDescendingSmallBig = "ti ti-sort-descending-small-big";
+    public const string SortOff = "ti ti-sort-off";
     public const string SortZA = "ti ti-sort-z-a";
     public const string Sos = "ti ti-sos";
     public const string Soup = "ti ti-soup";
@@ -6134,6 +6149,7 @@ public static class TablerIconConstants
     public const string TextDirectionLtr = "ti ti-text-direction-ltr";
     public const string TextDirectionRtl = "ti ti-text-direction-rtl";
     public const string TextGrammar = "ti ti-text-grammar";
+    public const string TextHeight = "ti ti-text-height";
     public const string TextIncrease = "ti ti-text-increase";
     public const string TextOrientation = "ti ti-text-orientation";
     public const string TextOutline = "ti ti-text-outline";
@@ -6149,6 +6165,7 @@ public static class TablerIconConstants
     public const string TextScanAi = "ti ti-text-scan-ai";
     public const string TextSize = "ti ti-text-size";
     public const string TextSpellcheck = "ti ti-text-spellcheck";
+    public const string TextWidth = "ti ti-text-width";
     public const string TextWrap = "ti ti-text-wrap";
     public const string TextWrapColumn = "ti ti-text-wrap-column";
     public const string TextWrapDisabled = "ti ti-text-wrap-disabled";
@@ -6391,6 +6408,7 @@ public static class TablerIconConstants
     public const string UsersStar = "ti ti-users-star";
     public const string UsersUp = "ti ti-users-up";
     public const string UsersX = "ti ti-users-x";
+    public const string UtilityTrailer = "ti ti-utility-trailer";
     public const string UvIndex = "ti ti-uv-index";
     public const string UxCircle = "ti ti-ux-circle";
     public const string Vaccine = "ti ti-vaccine";
