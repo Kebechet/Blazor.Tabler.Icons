@@ -865,6 +865,7 @@ public static class TablerIconConstants
     public const string BoxPadding = "ti ti-box-padding";
     public const string BoxSeam = "ti ti-box-seam";
     public const string Braces = "ti ti-braces";
+    public const string BracesIf = "ti ti-braces-if";
     public const string BracesOff = "ti ti-braces-off";
     public const string Brackets = "ti ti-brackets";
     public const string BracketsAngle = "ti ti-brackets-angle";
@@ -903,6 +904,7 @@ public static class TablerIconConstants
     public const string BrandAngular = "ti ti-brand-angular";
     public const string BrandAngularFilled = "tif tif-brand-angular";
     public const string BrandAnsible = "ti ti-brand-ansible";
+    public const string BrandAnthropic = "ti ti-brand-anthropic";
     public const string BrandAo3 = "ti ti-brand-ao3";
     public const string BrandAppgallery = "ti ti-brand-appgallery";
     public const string BrandApple = "ti ti-brand-apple";
@@ -949,10 +951,12 @@ public static class TablerIconConstants
     public const string BrandChrome = "ti ti-brand-chrome";
     public const string BrandCinema4d = "ti ti-brand-cinema-4d";
     public const string BrandCitymapper = "ti ti-brand-citymapper";
+    public const string BrandClaude = "ti ti-brand-claude";
     public const string BrandCloudflare = "ti ti-brand-cloudflare";
     public const string BrandCodecov = "ti ti-brand-codecov";
     public const string BrandCodepen = "ti ti-brand-codepen";
     public const string BrandCodesandbox = "ti ti-brand-codesandbox";
+    public const string BrandCohere = "ti ti-brand-cohere";
     public const string BrandCohost = "ti ti-brand-cohost";
     public const string BrandCoinbase = "ti ti-brand-coinbase";
     public const string BrandComedyCentral = "ti ti-brand-comedy-central";
@@ -972,6 +976,7 @@ public static class TablerIconConstants
     public const string BrandDaysCounter = "ti ti-brand-days-counter";
     public const string BrandDcos = "ti ti-brand-dcos";
     public const string BrandDebian = "ti ti-brand-debian";
+    public const string BrandDeepseek = "ti ti-brand-deepseek";
     public const string BrandDeezer = "ti ti-brand-deezer";
     public const string BrandDeliveroo = "ti ti-brand-deliveroo";
     public const string BrandDeno = "ti ti-brand-deno";
@@ -1032,6 +1037,7 @@ public static class TablerIconConstants
     public const string BrandGoogleDrive = "ti ti-brand-google-drive";
     public const string BrandGoogleFilled = "tif tif-brand-google";
     public const string BrandGoogleFit = "ti ti-brand-google-fit";
+    public const string BrandGoogleGemini = "ti ti-brand-google-gemini";
     public const string BrandGoogleHome = "ti ti-brand-google-home";
     public const string BrandGoogleMaps = "ti ti-brand-google-maps";
     public const string BrandGoogleOne = "ti ti-brand-google-one";
@@ -1042,6 +1048,7 @@ public static class TablerIconConstants
     public const string BrandGraphql = "ti ti-brand-graphql";
     public const string BrandGravatar = "ti ti-brand-gravatar";
     public const string BrandGrindr = "ti ti-brand-grindr";
+    public const string BrandGrok = "ti ti-brand-grok";
     public const string BrandGuardian = "ti ti-brand-guardian";
     public const string BrandGumroad = "ti ti-brand-gumroad";
     public const string BrandHackerrank = "ti ti-brand-hackerrank";
@@ -1050,6 +1057,7 @@ public static class TablerIconConstants
     public const string BrandHexo = "ti ti-brand-hexo";
     public const string BrandHipchat = "ti ti-brand-hipchat";
     public const string BrandHtml5 = "ti ti-brand-html5";
+    public const string BrandHuggingFace = "ti ti-brand-hugging-face";
     public const string BrandInertia = "ti ti-brand-inertia";
     public const string BrandInfakt = "ti ti-brand-infakt";
     public const string BrandInstagram = "ti ti-brand-instagram";
@@ -1090,6 +1098,7 @@ public static class TablerIconConstants
     public const string BrandMessengerFilled = "tif tif-brand-messenger";
     public const string BrandMeta = "ti ti-brand-meta";
     public const string BrandMetabrainz = "ti ti-brand-metabrainz";
+    public const string BrandMidjourney = "ti ti-brand-midjourney";
     public const string BrandMinecraft = "ti ti-brand-minecraft";
     public const string BrandMiniprogram = "ti ti-brand-miniprogram";
     public const string BrandMisskey = "ti ti-brand-misskey";
@@ -1148,6 +1157,7 @@ public static class TablerIconConstants
     public const string BrandPushover = "ti ti-brand-pushover";
     public const string BrandPython = "ti ti-brand-python";
     public const string BrandQq = "ti ti-brand-qq";
+    public const string BrandQwen = "ti ti-brand-qwen";
     public const string BrandRadixUi = "ti ti-brand-radix-ui";
     public const string BrandReact = "ti ti-brand-react";
     public const string BrandReactNative = "ti ti-brand-react-native";
@@ -1182,6 +1192,7 @@ public static class TablerIconConstants
     public const string BrandSpeedtest = "ti ti-brand-speedtest";
     public const string BrandSpotify = "ti ti-brand-spotify";
     public const string BrandSpotifyFilled = "tif tif-brand-spotify";
+    public const string BrandStabilityAi = "ti ti-brand-stability-ai";
     public const string BrandStackoverflow = "ti ti-brand-stackoverflow";
     public const string BrandStackshare = "ti ti-brand-stackshare";
     public const string BrandSteam = "ti ti-brand-steam";
@@ -1997,6 +2008,7 @@ public static class TablerIconConstants
     public const string CircleX = "ti ti-circle-x";
     public const string CircleXFilled = "tif tif-circle-x";
     public const string Circles = "ti ti-circles";
+    public const string CirclesDots = "ti ti-circles-dots";
     public const string CirclesFilled = "tif tif-circles";
     public const string CirclesRelation = "ti ti-circles-relation";
     public const string CircuitAmmeter = "ti ti-circuit-ammeter";
@@ -2015,6 +2027,7 @@ public static class TablerIconConstants
     public const string CircuitMotor = "ti ti-circuit-motor";
     public const string CircuitPushbutton = "ti ti-circuit-pushbutton";
     public const string CircuitResistor = "ti ti-circuit-resistor";
+    public const string CircuitResistorIec = "ti ti-circuit-resistor-iec";
     public const string CircuitSwitchClosed = "ti ti-circuit-switch-closed";
     public const string CircuitSwitchOpen = "ti ti-circuit-switch-open";
     public const string CircuitVoltmeter = "ti ti-circuit-voltmeter";
@@ -3417,6 +3430,7 @@ public static class TablerIconConstants
     public const string GiftCardFilled = "tif tif-gift-card";
     public const string GiftFilled = "tif tif-gift";
     public const string GiftOff = "ti ti-gift-off";
+    public const string GiftOpen = "ti ti-gift-open";
     public const string GitBranch = "ti ti-git-branch";
     public const string GitBranchCheck = "ti ti-git-branch-check";
     public const string GitBranchDeleted = "ti ti-git-branch-deleted";
@@ -4777,6 +4791,7 @@ public static class TablerIconConstants
     public const string Number1Small = "ti ti-number-1-small";
     public const string Number10 = "ti ti-number-10";
     public const string Number10Small = "ti ti-number-10-small";
+    public const string Number100Dots = "ti ti-number-100-dots";
     public const string Number100Small = "ti ti-number-100-small";
     public const string Number11 = "ti ti-number-11";
     public const string Number11Small = "ti ti-number-11-small";
@@ -5532,6 +5547,7 @@ public static class TablerIconConstants
     public const string RotateClockwise = "ti ti-rotate-clockwise";
     public const string RotateClockwise2 = "ti ti-rotate-clockwise-2";
     public const string RotateDot = "ti ti-rotate-dot";
+    public const string RotateKey = "ti ti-rotate-key";
     public const string RotateRectangle = "ti ti-rotate-rectangle";
     public const string Roulette = "ti ti-roulette";
     public const string Route = "ti ti-route";
@@ -6268,6 +6284,7 @@ public static class TablerIconConstants
     public const string Sum = "ti ti-sum";
     public const string SumOff = "ti ti-sum-off";
     public const string Sun = "ti ti-sun";
+    public const string SunArrowUp = "ti ti-sun-arrow-up";
     public const string SunElectricity = "ti ti-sun-electricity";
     public const string SunFilled = "tif tif-sun";
     public const string SunHigh = "ti ti-sun-high";
@@ -6728,6 +6745,7 @@ public static class TablerIconConstants
     public const string VersionsFilled = "tif tif-versions";
     public const string VersionsOff = "ti ti-versions-off";
     public const string Video = "ti ti-video";
+    public const string VideoConference = "ti ti-video-conference";
     public const string VideoFilled = "tif tif-video";
     public const string VideoMinus = "ti ti-video-minus";
     public const string VideoMinusFilled = "tif tif-video-minus";
