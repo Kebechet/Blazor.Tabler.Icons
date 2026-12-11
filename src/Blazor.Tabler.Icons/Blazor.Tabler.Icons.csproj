@@ -19,8 +19,8 @@
     <RepositoryType>git</RepositoryType>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <PackageIcon>icon.png</PackageIcon>
-    <Version>3.56.0.1</Version>
-    <PackageReleaseNotes>Depends on Microsoft.AspNetCore.Components instead of Microsoft.AspNetCore.Components.Web. The icons never used Components.Web, and on net10.0 it pulled in Microsoft.Extensions.Validation 10.0.0, which has a high severity vulnerability (CVE-2026-136568) and fails restore in projects that treat warnings as errors. An app that relied on this package to bring in Microsoft.AspNetCore.Components.Web must now reference it itself; Blazor apps already get it from their SDK.</PackageReleaseNotes>
+    <Version>3.57.0</Version>
+    <PackageReleaseNotes>Bumped to Tabler Icons v3.57.0</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

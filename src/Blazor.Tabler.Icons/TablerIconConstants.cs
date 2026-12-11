@@ -786,6 +786,12 @@ public static class TablerIconConstants
     public const string Boom = "ti ti-boom";
     public const string BoomFilled = "tif tif-boom";
     public const string BorderAll = "ti ti-border-all";
+    public const string BorderAllOpenBottom = "ti ti-border-all-open-bottom";
+    public const string BorderAllOpenLeft = "ti ti-border-all-open-left";
+    public const string BorderAllOpenRight = "ti ti-border-all-open-right";
+    public const string BorderAllOpenTop = "ti ti-border-all-open-top";
+    public const string BorderAllSplitHorizontal = "ti ti-border-all-split-horizontal";
+    public const string BorderAllSplitVertical = "ti ti-border-all-split-vertical";
     public const string BorderBottom = "ti ti-border-bottom";
     public const string BorderBottomPlus = "ti ti-border-bottom-plus";
     public const string BorderCornerIos = "ti ti-border-corner-ios";
@@ -864,6 +870,7 @@ public static class TablerIconConstants
     public const string BoxOff = "ti ti-box-off";
     public const string BoxPadding = "ti ti-box-padding";
     public const string BoxSeam = "ti ti-box-seam";
+    public const string BoxShapes = "ti ti-box-shapes";
     public const string Braces = "ti ti-braces";
     public const string BracesIf = "ti ti-braces-if";
     public const string BracesOff = "ti ti-braces-off";
@@ -1386,6 +1393,7 @@ public static class TablerIconConstants
     public const string BuildingFactory = "ti ti-building-factory";
     public const string BuildingFactory2 = "ti ti-building-factory-2";
     public const string BuildingFortress = "ti ti-building-fortress";
+    public const string BuildingGarage = "ti ti-building-garage";
     public const string BuildingHeart = "ti ti-building-heart";
     public const string BuildingHospital = "ti ti-building-hospital";
     public const string BuildingHospitalPin = "ti ti-building-hospital-pin";
@@ -3395,6 +3403,7 @@ public static class TablerIconConstants
     public const string Gauge = "ti ti-gauge";
     public const string GaugeFilled = "tif tif-gauge";
     public const string GaugeOff = "ti ti-gauge-off";
+    public const string GaussianDistribution = "ti ti-gaussian-distribution";
     public const string Gavel = "ti ti-gavel";
     public const string GenderAgender = "ti ti-gender-agender";
     public const string GenderAgenderFilled = "tif tif-gender-agender";
@@ -5170,6 +5179,7 @@ public static class TablerIconConstants
     public const string PinEnd = "ti ti-pin-end";
     public const string PinFilled = "tif tif-pin";
     public const string PinInvoke = "ti ti-pin-invoke";
+    public const string PinOff = "ti ti-pin-off";
     public const string PingPong = "ti ti-ping-pong";
     public const string Pinned = "ti ti-pinned";
     public const string PinnedFilled = "tif tif-pinned";
@@ -5502,6 +5512,7 @@ public static class TablerIconConstants
     public const string Robot = "ti ti-robot";
     public const string RobotFace = "ti ti-robot-face";
     public const string RobotOff = "ti ti-robot-off";
+    public const string RobotUser = "ti ti-robot-user";
     public const string Rocket = "ti ti-rocket";
     public const string RocketOff = "ti ti-rocket-off";
     public const string RockingChair = "ti ti-rocking-chair";
@@ -5558,6 +5569,7 @@ public static class TablerIconConstants
     public const string RouteScan = "ti ti-route-scan";
     public const string RouteSquare = "ti ti-route-square";
     public const string RouteSquare2 = "ti ti-route-square-2";
+    public const string RouteText = "ti ti-route-text";
     public const string RouteX = "ti ti-route-x";
     public const string RouteX2 = "ti ti-route-x-2";
     public const string Router = "ti ti-router";
@@ -5979,6 +5991,10 @@ public static class TablerIconConstants
     public const string SquareChevronsRightFilled = "tif tif-square-chevrons-right";
     public const string SquareChevronsUp = "ti ti-square-chevrons-up";
     public const string SquareChevronsUpFilled = "tif tif-square-chevrons-up";
+    public const string SquareCornerBottomLeft = "ti ti-square-corner-bottom-left";
+    public const string SquareCornerBottomRight = "ti ti-square-corner-bottom-right";
+    public const string SquareCornerTopLeft = "ti ti-square-corner-top-left";
+    public const string SquareCornerTopRight = "ti ti-square-corner-top-right";
     public const string SquareDashed = "ti ti-square-dashed";
     public const string SquareDashedTopSolid = "ti ti-square-dashed-top-solid";
     public const string SquareDashedX = "ti ti-square-dashed-x";
@@ -6616,6 +6632,7 @@ public static class TablerIconConstants
     public const string TriangleSquareCircle = "ti ti-triangle-square-circle";
     public const string TriangleSquareCircleFilled = "tif tif-triangle-square-circle";
     public const string Triangles = "ti ti-triangles";
+    public const string TriangularDistribution = "ti ti-triangular-distribution";
     public const string Trident = "ti ti-trident";
     public const string Trolley = "ti ti-trolley";
     public const string TrolleyFilled = "tif tif-trolley";
@@ -6651,6 +6668,7 @@ public static class TablerIconConstants
     public const string Underline = "ti ti-underline";
     public const string UnderlineOff = "ti ti-underline-off";
     public const string Unicycle = "ti ti-unicycle";
+    public const string UniformDistribution = "ti ti-uniform-distribution";
     public const string Universe = "ti ti-universe";
     public const string Unlink = "ti ti-unlink";
     public const string Upload = "ti ti-upload";
