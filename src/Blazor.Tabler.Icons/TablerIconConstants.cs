@@ -921,6 +921,7 @@ public static class TablerIconConstants
     public const string BrandApplePodcast = "ti ti-brand-apple-podcast";
     public const string BrandAppstore = "ti ti-brand-appstore";
     public const string BrandArc = "ti ti-brand-arc";
+    public const string BrandArchLinux = "ti ti-brand-arch-linux";
     public const string BrandAsana = "ti ti-brand-asana";
     public const string BrandAstro = "ti ti-brand-astro";
     public const string BrandAudible = "ti ti-brand-audible";
@@ -932,6 +933,7 @@ public static class TablerIconConstants
     public const string BrandBaidu = "ti ti-brand-baidu";
     public const string BrandBandcamp = "ti ti-brand-bandcamp";
     public const string BrandBandlab = "ti ti-brand-bandlab";
+    public const string BrandBash = "ti ti-brand-bash";
     public const string BrandBeats = "ti ti-brand-beats";
     public const string BrandBebo = "ti ti-brand-bebo";
     public const string BrandBehance = "ti ti-brand-behance";
@@ -1014,6 +1016,7 @@ public static class TablerIconConstants
     public const string BrandEvernote = "ti ti-brand-evernote";
     public const string BrandFacebook = "ti ti-brand-facebook";
     public const string BrandFacebookFilled = "tif tif-brand-facebook";
+    public const string BrandFedora = "ti ti-brand-fedora";
     public const string BrandFeedly = "ti ti-brand-feedly";
     public const string BrandFigma = "ti ti-brand-figma";
     public const string BrandFilezilla = "ti ti-brand-filezilla";
@@ -1076,6 +1079,7 @@ public static class TablerIconConstants
     public const string BrandJuejin = "ti ti-brand-juejin";
     public const string BrandKakaoTalk = "ti ti-brand-kakao-talk";
     public const string BrandKakoTalk = "ti ti-brand-kako-talk";
+    public const string BrandKaliLinux = "ti ti-brand-kali-linux";
     public const string BrandKbin = "ti ti-brand-kbin";
     public const string BrandKick = "ti ti-brand-kick";
     public const string BrandKickFilled = "tif tif-brand-kick";
@@ -1090,6 +1094,8 @@ public static class TablerIconConstants
     public const string BrandLinkedinFilled = "tif tif-brand-linkedin";
     public const string BrandLinktree = "ti ti-brand-linktree";
     public const string BrandLinqpad = "ti ti-brand-linqpad";
+    public const string BrandLinux = "ti ti-brand-linux";
+    public const string BrandLinuxMint = "ti ti-brand-linux-mint";
     public const string BrandLivewire = "ti ti-brand-livewire";
     public const string BrandLoom = "ti ti-brand-loom";
     public const string BrandMailgun = "ti ti-brand-mailgun";
@@ -1122,6 +1128,7 @@ public static class TablerIconConstants
     public const string BrandNexo = "ti ti-brand-nexo";
     public const string BrandNextcloud = "ti ti-brand-nextcloud";
     public const string BrandNextjs = "ti ti-brand-nextjs";
+    public const string BrandNginx = "ti ti-brand-nginx";
     public const string BrandNodejs = "ti ti-brand-nodejs";
     public const string BrandNordVpn = "ti ti-brand-nord-vpn";
     public const string BrandNotion = "ti ti-brand-notion";
@@ -2251,6 +2258,7 @@ public static class TablerIconConstants
     public const string ConfettiOff = "ti ti-confetti-off";
     public const string Confucius = "ti ti-confucius";
     public const string CongruentTo = "ti ti-congruent-to";
+    public const string Conjunction = "ti ti-conjunction";
     public const string Connection = "ti ti-connection";
     public const string Container = "ti ti-container";
     public const string ContainerFilled = "tif tif-container";
@@ -3007,6 +3015,7 @@ public static class TablerIconConstants
     public const string FaceMaskFilled = "tif tif-face-mask";
     public const string FaceMaskOff = "ti ti-face-mask-off";
     public const string Fall = "ti ti-fall";
+    public const string Faucet = "ti ti-faucet";
     public const string Favicon = "ti ti-favicon";
     public const string FaviconFilled = "tif tif-favicon";
     public const string Feather = "ti ti-feather";
@@ -3895,6 +3904,7 @@ public static class TablerIconConstants
     public const string Jpg = "ti ti-jpg";
     public const string Json = "ti ti-json";
     public const string JumpRope = "ti ti-jump-rope";
+    public const string Jupiter = "ti ti-jupiter";
     public const string Karate = "ti ti-karate";
     public const string Kayak = "ti ti-kayak";
     public const string Kering = "ti ti-kering";
@@ -4247,6 +4257,7 @@ public static class TablerIconConstants
     public const string Loop = "ti ti-loop";
     public const string Luggage = "ti ti-luggage";
     public const string LuggageOff = "ti ti-luggage-off";
+    public const string LunarNode = "ti ti-lunar-node";
     public const string Lungs = "ti ti-lungs";
     public const string LungsFilled = "tif tif-lungs";
     public const string LungsOff = "ti ti-lungs-off";
@@ -4440,6 +4451,7 @@ public static class TablerIconConstants
     public const string Menu4 = "ti ti-menu-4";
     public const string MenuDeep = "ti ti-menu-deep";
     public const string MenuOrder = "ti ti-menu-order";
+    public const string Mercury = "ti ti-mercury";
     public const string Mesh = "ti ti-mesh";
     public const string MeshFilled = "tif tif-mesh";
     public const string Message = "ti ti-message";
@@ -4766,6 +4778,7 @@ public static class TablerIconConstants
     public const string Needle = "ti ti-needle";
     public const string NeedleFilled = "tif tif-needle";
     public const string NeedleThread = "ti ti-needle-thread";
+    public const string Neptune = "ti ti-neptune";
     public const string Network = "ti ti-network";
     public const string NetworkOff = "ti ti-network-off";
     public const string NewSection = "ti ti-new-section";
@@ -4936,6 +4949,7 @@ public static class TablerIconConstants
     public const string Omega = "ti ti-omega";
     public const string Opacity = "ti ti-opacity";
     public const string OpacityFilled = "tif tif-opacity";
+    public const string Opposition = "ti ti-opposition";
     public const string Option = "ti ti-option";
     public const string Orbit = "ti ti-orbit";
     public const string OrbitVertical = "ti ti-orbit-vertical";
@@ -5286,6 +5300,7 @@ public static class TablerIconConstants
     public const string PlusEqual = "ti ti-plus-equal";
     public const string PlusFilled = "tif tif-plus";
     public const string PlusMinus = "ti ti-plus-minus";
+    public const string Pluto = "ti ti-pluto";
     public const string Png = "ti ti-png";
     public const string Podium = "ti ti-podium";
     public const string PodiumOff = "ti ti-podium-off";
@@ -5608,6 +5623,7 @@ public static class TablerIconConstants
     public const string Satellite = "ti ti-satellite";
     public const string SatelliteFilled = "tif tif-satellite";
     public const string SatelliteOff = "ti ti-satellite-off";
+    public const string Saturn = "ti ti-saturn";
     public const string Sausage = "ti ti-sausage";
     public const string Scale = "ti ti-scale";
     public const string ScaleFilled = "tif tif-scale";
@@ -5668,6 +5684,7 @@ public static class TablerIconConstants
     public const string SelectAll = "ti ti-select-all";
     public const string SelectFilled = "tif tif-select";
     public const string Selector = "ti ti-selector";
+    public const string SelfHosting = "ti ti-self-hosting";
     public const string SemiTrailer = "ti ti-semi-trailer";
     public const string Send = "ti ti-send";
     public const string Send2 = "ti ti-send-2";
@@ -6672,6 +6689,7 @@ public static class TablerIconConstants
     public const string Universe = "ti ti-universe";
     public const string Unlink = "ti ti-unlink";
     public const string Upload = "ti ti-upload";
+    public const string Uranus = "ti ti-uranus";
     public const string Urgent = "ti ti-urgent";
     public const string Usb = "ti ti-usb";
     public const string User = "ti ti-user";
