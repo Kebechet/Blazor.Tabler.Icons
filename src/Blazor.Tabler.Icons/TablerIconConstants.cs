@@ -569,6 +569,7 @@ public static class TablerIconConstants
     public const string BarbellFilled = "tif tif-barbell";
     public const string BarbellOff = "ti ti-barbell-off";
     public const string Barcode = "ti ti-barcode";
+    public const string BarcodeBars = "ti ti-barcode-bars";
     public const string BarcodeOff = "ti ti-barcode-off";
     public const string Barrel = "ti ti-barrel";
     public const string BarrelOff = "ti ti-barrel-off";
@@ -749,6 +750,7 @@ public static class TablerIconConstants
     public const string Book = "ti ti-book";
     public const string Book2 = "ti ti-book-2";
     public const string Book2Filled = "tif tif-book-2";
+    public const string BookAi = "ti ti-book-ai";
     public const string BookClone = "ti ti-book-clone";
     public const string BookDownload = "ti ti-book-download";
     public const string BookFilled = "tif tif-book";
@@ -1450,6 +1452,7 @@ public static class TablerIconConstants
     public const string CalculatorFilled = "tif tif-calculator";
     public const string CalculatorOff = "ti ti-calculator-off";
     public const string Calendar = "ti ti-calendar";
+    public const string CalendarAi = "ti ti-calendar-ai";
     public const string CalendarBolt = "ti ti-calendar-bolt";
     public const string CalendarCancel = "ti ti-calendar-cancel";
     public const string CalendarCheck = "ti ti-calendar-check";
@@ -2499,6 +2502,7 @@ public static class TablerIconConstants
     public const string DashboardFilled = "tif tif-dashboard";
     public const string DashboardOff = "ti ti-dashboard-off";
     public const string Database = "ti ti-database";
+    public const string DatabaseAi = "ti ti-database-ai";
     public const string DatabaseBolt = "ti ti-database-bolt";
     public const string DatabaseCancel = "ti ti-database-cancel";
     public const string DatabaseCheck = "ti ti-database-check";
@@ -3026,6 +3030,7 @@ public static class TablerIconConstants
     public const string EyeDown = "ti ti-eye-down";
     public const string EyeEdit = "ti ti-eye-edit";
     public const string EyeExclamation = "ti ti-eye-exclamation";
+    public const string EyeFile = "ti ti-eye-file";
     public const string EyeFilled = "tif tif-eye";
     public const string EyeFlame = "ti ti-eye-flame";
     public const string EyeHeart = "ti ti-eye-heart";
@@ -3115,6 +3120,7 @@ public static class TablerIconConstants
     public const string FileExcel = "ti ti-file-excel";
     public const string FileExcelFilled = "tif tif-file-excel";
     public const string FileExport = "ti ti-file-export";
+    public const string FileEye = "ti ti-file-eye";
     public const string FileFilled = "tif tif-file";
     public const string FileFunction = "ti ti-file-function";
     public const string FileFunctionFilled = "tif tif-file-function";
@@ -4196,6 +4202,7 @@ public static class TablerIconConstants
     public const string LinkUp = "ti ti-link-up";
     public const string LinkX = "ti ti-link-x";
     public const string List = "ti ti-list";
+    public const string ListAi = "ti ti-list-ai";
     public const string ListCheck = "ti ti-list-check";
     public const string ListCheckFilled = "tif tif-list-check";
     public const string ListDetails = "ti ti-list-details";
@@ -4756,10 +4763,12 @@ public static class TablerIconConstants
     public const string Multiplier15x = "ti ti-multiplier-1-5x";
     public const string Multiplier1x = "ti ti-multiplier-1x";
     public const string Multiplier2x = "ti ti-multiplier-2x";
+    public const string MuscleBicep = "ti ti-muscle-bicep";
     public const string Mushroom = "ti ti-mushroom";
     public const string MushroomFilled = "tif tif-mushroom";
     public const string MushroomOff = "ti ti-mushroom-off";
     public const string Music = "ti ti-music";
+    public const string MusicAi = "ti ti-music-ai";
     public const string MusicBolt = "ti ti-music-bolt";
     public const string MusicCancel = "ti ti-music-cancel";
     public const string MusicCheck = "ti ti-music-check";
@@ -4842,6 +4851,7 @@ public static class TablerIconConstants
     public const string Notebook = "ti ti-notebook";
     public const string NotebookOff = "ti ti-notebook-off";
     public const string Notes = "ti ti-notes";
+    public const string NotesAi = "ti ti-notes-ai";
     public const string NotesFilled = "tif tif-notes";
     public const string NotesOff = "ti ti-notes-off";
     public const string Notification = "ti ti-notification";
@@ -5426,6 +5436,7 @@ public static class TablerIconConstants
     public const string Pyramid = "ti ti-pyramid";
     public const string PyramidOff = "ti ti-pyramid-off";
     public const string PyramidPlus = "ti ti-pyramid-plus";
+    public const string QrCodeFrame = "ti ti-qr-code-frame";
     public const string Qrcode = "ti ti-qrcode";
     public const string QrcodeOff = "ti ti-qrcode-off";
     public const string QuestionMark = "ti ti-question-mark";
@@ -5565,6 +5576,7 @@ public static class TablerIconConstants
     public const string RoadSign = "ti ti-road-sign";
     public const string RoadSignFilled = "tif tif-road-sign";
     public const string Robot = "ti ti-robot";
+    public const string RobotAi = "ti ti-robot-ai";
     public const string RobotFace = "ti ti-robot-face";
     public const string RobotOff = "ti ti-robot-off";
     public const string RobotUser = "ti ti-robot-user";
@@ -5724,6 +5736,7 @@ public static class TablerIconConstants
     public const string SelectAll = "ti ti-select-all";
     public const string SelectFilled = "tif tif-select";
     public const string Selector = "ti ti-selector";
+    public const string SelectorOff = "ti ti-selector-off";
     public const string SelfHosting = "ti ti-self-hosting";
     public const string SemiTrailer = "ti ti-semi-trailer";
     public const string Send = "ti ti-send";
@@ -6397,6 +6410,7 @@ public static class TablerIconConstants
     public const string Swords = "ti ti-swords";
     public const string TabClose = "ti ti-tab-close";
     public const string Table = "ti ti-table";
+    public const string TableAi = "ti ti-table-ai";
     public const string TableAlias = "ti ti-table-alias";
     public const string TableBolt = "ti ti-table-bolt";
     public const string TableCancel = "ti ti-table-cancel";
@@ -6506,6 +6520,7 @@ public static class TablerIconConstants
     public const string Terminal = "ti ti-terminal";
     public const string Terminal2 = "ti ti-terminal-2";
     public const string Terminal2Filled = "tif tif-terminal-2";
+    public const string TerminalAi = "ti ti-terminal-ai";
     public const string TestPipe = "ti ti-test-pipe";
     public const string TestPipe2 = "ti ti-test-pipe-2";
     public const string TestPipe2Filled = "tif tif-test-pipe-2";
@@ -6733,6 +6748,7 @@ public static class TablerIconConstants
     public const string Urgent = "ti ti-urgent";
     public const string Usb = "ti ti-usb";
     public const string User = "ti ti-user";
+    public const string UserAi = "ti ti-user-ai";
     public const string UserBitcoin = "ti ti-user-bitcoin";
     public const string UserBolt = "ti ti-user-bolt";
     public const string UserCancel = "ti ti-user-cancel";
@@ -6771,6 +6787,7 @@ public static class TablerIconConstants
     public const string UserUp = "ti ti-user-up";
     public const string UserX = "ti ti-user-x";
     public const string Users = "ti ti-users";
+    public const string UsersAi = "ti ti-users-ai";
     public const string UsersBolt = "ti ti-users-bolt";
     public const string UsersCancel = "ti ti-users-cancel";
     public const string UsersCheck = "ti ti-users-check";
@@ -6957,6 +6974,7 @@ public static class TablerIconConstants
     public const string WomanFilled = "tif tif-woman";
     public const string Wood = "ti ti-wood";
     public const string World = "ti ti-world";
+    public const string WorldAi = "ti ti-world-ai";
     public const string WorldBolt = "ti ti-world-bolt";
     public const string WorldCancel = "ti ti-world-cancel";
     public const string WorldCheck = "ti ti-world-check";
