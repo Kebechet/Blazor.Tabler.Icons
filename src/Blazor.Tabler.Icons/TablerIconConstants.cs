@@ -1357,6 +1357,7 @@ public static class TablerIconConstants
     public const string BrowserXFilled = "tif tif-browser-x";
     public const string Brush = "ti ti-brush";
     public const string BrushOff = "ti ti-brush-off";
+    public const string BrushPaint = "ti ti-brush-paint";
     public const string Bubble = "ti ti-bubble";
     public const string BubbleFilled = "tif tif-bubble";
     public const string BubbleMinus = "ti ti-bubble-minus";
@@ -2377,6 +2378,7 @@ public static class TablerIconConstants
     public const string CreditCardOff = "ti ti-credit-card-off";
     public const string CreditCardPay = "ti ti-credit-card-pay";
     public const string CreditCardRefund = "ti ti-credit-card-refund";
+    public const string CreditcardNumbers = "ti ti-creditcard-numbers";
     public const string Credits = "ti ti-credits";
     public const string Cricket = "ti ti-cricket";
     public const string Crop = "ti ti-crop";
@@ -4222,7 +4224,9 @@ public static class TablerIconConstants
     public const string Loader2 = "ti ti-loader-2";
     public const string Loader3 = "ti ti-loader-3";
     public const string Loader4 = "ti ti-loader-4";
+    public const string LoaderDense = "ti ti-loader-dense";
     public const string LoaderQuarter = "ti ti-loader-quarter";
+    public const string LoaderSlow = "ti ti-loader-slow";
     public const string Location = "ti ti-location";
     public const string LocationBolt = "ti ti-location-bolt";
     public const string LocationBroken = "ti ti-location-broken";
@@ -4737,8 +4741,16 @@ public static class TablerIconConstants
     public const string Moon = "ti ti-moon";
     public const string Moon2 = "ti ti-moon-2";
     public const string MoonFilled = "tif tif-moon";
+    public const string MoonFirstQuarter = "ti ti-moon-first-quarter";
+    public const string MoonFull = "ti ti-moon-full";
+    public const string MoonLastQuarter = "ti ti-moon-last-quarter";
+    public const string MoonNew = "ti ti-moon-new";
     public const string MoonOff = "ti ti-moon-off";
     public const string MoonStars = "ti ti-moon-stars";
+    public const string MoonWaningCrescent = "ti ti-moon-waning-crescent";
+    public const string MoonWaningGibbous = "ti ti-moon-waning-gibbous";
+    public const string MoonWaxingCrescent = "ti ti-moon-waxing-crescent";
+    public const string MoonWaxingGibbous = "ti ti-moon-waxing-gibbous";
     public const string Moped = "ti ti-moped";
     public const string Mosque = "ti ti-mosque";
     public const string Motorbike = "ti ti-motorbike";
@@ -5143,6 +5155,7 @@ public static class TablerIconConstants
     public const string Percentage80 = "ti ti-percentage-80";
     public const string Percentage90 = "ti ti-percentage-90";
     public const string Perfume = "ti ti-perfume";
+    public const string PersonMindBody = "ti ti-person-mind-body";
     public const string Perspective = "ti ti-perspective";
     public const string PerspectiveFilled = "tif tif-perspective";
     public const string PerspectiveOff = "ti ti-perspective-off";
@@ -6334,6 +6347,7 @@ public static class TablerIconConstants
     public const string StarHalf = "ti ti-star-half";
     public const string StarHalfFilled = "tif tif-star-half";
     public const string StarOff = "ti ti-star-off";
+    public const string Starburst = "ti ti-starburst";
     public const string Stars = "ti ti-stars";
     public const string StarsFilled = "tif tif-stars";
     public const string StarsOff = "ti ti-stars-off";
@@ -6676,6 +6690,10 @@ public static class TablerIconConstants
     public const string TrashOff = "ti ti-trash-off";
     public const string TrashX = "ti ti-trash-x";
     public const string TrashXFilled = "tif tif-trash-x";
+    public const string TrayArrowDown = "ti ti-tray-arrow-down";
+    public const string TrayArrowUp = "ti ti-tray-arrow-up";
+    public const string TrayEmpty = "ti ti-tray-empty";
+    public const string TrayFilled = "ti ti-tray-filled";
     public const string Treadmill = "ti ti-treadmill";
     public const string TreasureChest = "ti ti-treasure-chest";
     public const string TreasureChestFilled = "tif tif-treasure-chest";
