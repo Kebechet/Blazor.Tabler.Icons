@@ -1687,8 +1687,12 @@ public static class TablerIconConstants
     public const string ChartArrows = "ti ti-chart-arrows";
     public const string ChartArrowsVertical = "ti ti-chart-arrows-vertical";
     public const string ChartBar = "ti ti-chart-bar";
+    public const string ChartBarAscending = "ti ti-chart-bar-ascending";
+    public const string ChartBarDescending = "ti ti-chart-bar-descending";
     public const string ChartBarOff = "ti ti-chart-bar-off";
     public const string ChartBarPopular = "ti ti-chart-bar-popular";
+    public const string ChartBarXAxis = "ti ti-chart-bar-x-axis";
+    public const string ChartBarYAxis = "ti ti-chart-bar-y-axis";
     public const string ChartBubble = "ti ti-chart-bubble";
     public const string ChartBubbleFilled = "tif tif-chart-bubble";
     public const string ChartCandle = "ti ti-chart-candle";
@@ -1718,6 +1722,7 @@ public static class TablerIconConstants
     public const string ChartHistogram = "ti ti-chart-histogram";
     public const string ChartInfographic = "ti ti-chart-infographic";
     public const string ChartLine = "ti ti-chart-line";
+    public const string ChartLineDots = "ti ti-chart-line-dots";
     public const string ChartPie = "ti ti-chart-pie";
     public const string ChartPie2 = "ti ti-chart-pie-2";
     public const string ChartPie2Filled = "tif tif-chart-pie-2";
@@ -1734,6 +1739,9 @@ public static class TablerIconConstants
     public const string ChartScatter3d = "ti ti-chart-scatter-3d";
     public const string ChartTreemap = "ti ti-chart-treemap";
     public const string ChartTreemapFilled = "tif tif-chart-treemap";
+    public const string ChartTrendDown = "ti ti-chart-trend-down";
+    public const string ChartTrendFlat = "ti ti-chart-trend-flat";
+    public const string ChartTrendUp = "ti ti-chart-trend-up";
     public const string Check = "ti ti-check";
     public const string CheckFilled = "tif tif-check";
     public const string Checkbox = "ti ti-checkbox";
@@ -2098,6 +2106,7 @@ public static class TablerIconConstants
     public const string ClickFilled = "tif tif-click";
     public const string CliffJumping = "ti ti-cliff-jumping";
     public const string Clipboard = "ti ti-clipboard";
+    public const string ClipboardChartLine = "ti ti-clipboard-chart-line";
     public const string ClipboardCheck = "ti ti-clipboard-check";
     public const string ClipboardCheckFilled = "tif tif-clipboard-check";
     public const string ClipboardCopy = "ti ti-clipboard-copy";
@@ -2400,6 +2409,7 @@ public static class TablerIconConstants
     public const string CrossFilled = "tif tif-cross";
     public const string CrossOff = "ti ti-cross-off";
     public const string Crosshair = "ti ti-crosshair";
+    public const string CrosshairCircle = "ti ti-crosshair-circle";
     public const string Crown = "ti ti-crown";
     public const string CrownFilled = "tif tif-crown";
     public const string CrownOff = "ti ti-crown-off";
@@ -2410,6 +2420,7 @@ public static class TablerIconConstants
     public const string Cube = "ti ti-cube";
     public const string Cube3dSphere = "ti ti-cube-3d-sphere";
     public const string Cube3dSphereOff = "ti ti-cube-3d-sphere-off";
+    public const string CubeGlass = "ti ti-cube-glass";
     public const string CubeOff = "ti ti-cube-off";
     public const string CubePlus = "ti ti-cube-plus";
     public const string CubeSend = "ti ti-cube-send";
@@ -2491,6 +2502,7 @@ public static class TablerIconConstants
     public const string CurrencyYuan = "ti ti-currency-yuan";
     public const string CurrencyZcash = "ti ti-currency-zcash";
     public const string CurrencyZloty = "ti ti-currency-zloty";
+    public const string CurrentDirect = "ti ti-current-direct";
     public const string CurrentLocation = "ti ti-current-location";
     public const string CurrentLocationFilled = "tif tif-current-location";
     public const string CurrentLocationOff = "ti ti-current-location-off";
@@ -3961,9 +3973,23 @@ public static class TablerIconConstants
     public const string KeyFilled = "tif tif-key";
     public const string KeyOff = "ti ti-key-off";
     public const string Keyboard = "ti ti-keyboard";
+    public const string KeyboardAlt = "ti ti-keyboard-alt";
+    public const string KeyboardBackspace = "ti ti-keyboard-backspace";
+    public const string KeyboardBackspaceFilled = "tif tif-keyboard-backspace";
+    public const string KeyboardBackspaceRight = "ti ti-keyboard-backspace-right";
+    public const string KeyboardCapsLock = "ti ti-keyboard-caps-lock";
+    public const string KeyboardCapsLockFilled = "tif tif-keyboard-caps-lock";
+    public const string KeyboardCommand = "ti ti-keyboard-command";
+    public const string KeyboardCommandOff = "ti ti-keyboard-command-off";
+    public const string KeyboardEnter = "ti ti-keyboard-enter";
+    public const string KeyboardEscape = "ti ti-keyboard-escape";
     public const string KeyboardFilled = "tif tif-keyboard";
     public const string KeyboardHide = "ti ti-keyboard-hide";
+    public const string KeyboardKeypadEnter = "ti ti-keyboard-keypad-enter";
     public const string KeyboardOff = "ti ti-keyboard-off";
+    public const string KeyboardOption = "ti ti-keyboard-option";
+    public const string KeyboardShift = "ti ti-keyboard-shift";
+    public const string KeyboardShiftFilled = "tif tif-keyboard-shift";
     public const string KeyboardShow = "ti ti-keyboard-show";
     public const string Keyframe = "ti ti-keyframe";
     public const string KeyframeAlignCenter = "ti ti-keyframe-align-center";
@@ -4212,6 +4238,7 @@ public static class TablerIconConstants
     public const string ListFilled = "tif tif-list";
     public const string ListLetters = "ti ti-list-letters";
     public const string ListNumbers = "ti ti-list-numbers";
+    public const string ListNumbersIncrement = "ti ti-list-numbers-increment";
     public const string ListSearch = "ti ti-list-search";
     public const string ListTree = "ti ti-list-tree";
     public const string LivePhoto = "ti ti-live-photo";
@@ -5156,6 +5183,8 @@ public static class TablerIconConstants
     public const string Percentage90 = "ti ti-percentage-90";
     public const string Perfume = "ti ti-perfume";
     public const string PersonMindBody = "ti ti-person-mind-body";
+    public const string PersonWalkArrival = "ti ti-person-walk-arrival";
+    public const string PersonWalkDeparture = "ti ti-person-walk-departure";
     public const string Perspective = "ti ti-perspective";
     public const string PerspectiveFilled = "tif tif-perspective";
     public const string PerspectiveOff = "ti ti-perspective-off";
@@ -5698,6 +5727,7 @@ public static class TablerIconConstants
     public const string ScaleOutlineOff = "ti ti-scale-outline-off";
     public const string Scan = "ti ti-scan";
     public const string ScanCube = "ti ti-scan-cube";
+    public const string ScanExclamation = "ti ti-scan-exclamation";
     public const string ScanEye = "ti ti-scan-eye";
     public const string ScanLetterA = "ti ti-scan-letter-a";
     public const string ScanLetterT = "ti ti-scan-letter-t";
@@ -6956,6 +6986,10 @@ public static class TablerIconConstants
     public const string WaveSine = "ti ti-wave-sine";
     public const string WaveSquare = "ti ti-wave-square";
     public const string Waveform = "ti ti-waveform";
+    public const string Waves3Down = "ti ti-waves-3-down";
+    public const string Waves3Left = "ti ti-waves-3-left";
+    public const string Waves3Right = "ti ti-waves-3-right";
+    public const string Waves3Up = "ti ti-waves-3-up";
     public const string WavesElectricity = "ti ti-waves-electricity";
     public const string Webhook = "ti ti-webhook";
     public const string WebhookOff = "ti ti-webhook-off";

@@ -19,8 +19,8 @@
     <RepositoryType>git</RepositoryType>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <PackageIcon>icon.png</PackageIcon>
-    <Version>3.61.0</Version>
-    <PackageReleaseNotes>Bumped to Tabler Icons v3.61.0</PackageReleaseNotes>
+    <Version>3.62.0</Version>
+    <PackageReleaseNotes>Bumped to Tabler Icons v3.62.0</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
