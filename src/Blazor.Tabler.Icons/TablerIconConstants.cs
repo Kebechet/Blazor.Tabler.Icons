@@ -216,6 +216,7 @@ public static class TablerIconConstants
     public const string AppsOff = "ti ti-apps-off";
     public const string ArcheryArrow = "ti ti-archery-arrow";
     public const string Archive = "ti ti-archive";
+    public const string ArchiveBox = "ti ti-archive-box";
     public const string ArchiveFilled = "tif tif-archive";
     public const string ArchiveOff = "ti ti-archive-off";
     public const string ArchiveRestore = "ti ti-archive-restore";
@@ -582,6 +583,7 @@ public static class TablerIconConstants
     public const string BaselineDensitySmall = "ti ti-baseline-density-small";
     public const string Basket = "ti ti-basket";
     public const string BasketBolt = "ti ti-basket-bolt";
+    public const string BasketBox = "ti ti-basket-box";
     public const string BasketCancel = "ti ti-basket-cancel";
     public const string BasketCheck = "ti ti-basket-check";
     public const string BasketCode = "ti ti-basket-code";
@@ -1423,10 +1425,12 @@ public static class TablerIconConstants
     public const string BuildingStadium = "ti ti-building-stadium";
     public const string BuildingStar = "ti ti-building-star";
     public const string BuildingStore = "ti ti-building-store";
+    public const string BuildingStoreBox = "ti ti-building-store-box";
     public const string BuildingStorePin = "ti ti-building-store-pin";
     public const string BuildingTunnel = "ti ti-building-tunnel";
     public const string BuildingUp = "ti ti-building-up";
     public const string BuildingWarehouse = "ti ti-building-warehouse";
+    public const string BuildingWarehouseBox = "ti ti-building-warehouse-box";
     public const string BuildingWindTurbine = "ti ti-building-wind-turbine";
     public const string BuildingX = "ti ti-building-x";
     public const string Buildings = "ti ti-buildings";
@@ -1455,6 +1459,7 @@ public static class TablerIconConstants
     public const string Calendar = "ti ti-calendar";
     public const string CalendarAi = "ti ti-calendar-ai";
     public const string CalendarBolt = "ti ti-calendar-bolt";
+    public const string CalendarBox = "ti ti-calendar-box";
     public const string CalendarCancel = "ti ti-calendar-cancel";
     public const string CalendarCheck = "ti ti-calendar-check";
     public const string CalendarClock = "ti ti-calendar-clock";
@@ -2135,6 +2140,7 @@ public static class TablerIconConstants
     public const string Clock24 = "ti ti-clock-24";
     public const string ClockBitcoin = "ti ti-clock-bitcoin";
     public const string ClockBolt = "ti ti-clock-bolt";
+    public const string ClockBox = "ti ti-clock-box";
     public const string ClockCancel = "ti ti-clock-cancel";
     public const string ClockCheck = "ti ti-clock-check";
     public const string ClockCode = "ti ti-clock-code";
@@ -3101,6 +3107,7 @@ public static class TablerIconConstants
     public const string FileBarcode = "ti ti-file-barcode";
     public const string FileBarcodeFilled = "tif tif-file-barcode";
     public const string FileBitcoin = "ti ti-file-bitcoin";
+    public const string FileBox = "ti ti-file-box";
     public const string FileBroken = "ti ti-file-broken";
     public const string FileCertificate = "ti ti-file-certificate";
     public const string FileChart = "ti ti-file-chart";
@@ -3392,6 +3399,7 @@ public static class TablerIconConstants
     public const string FolderAi = "ti ti-folder-ai";
     public const string FolderArrowRight = "ti ti-folder-arrow-right";
     public const string FolderBolt = "ti ti-folder-bolt";
+    public const string FolderBox = "ti ti-folder-box";
     public const string FolderCancel = "ti ti-folder-cancel";
     public const string FolderCheck = "ti ti-folder-check";
     public const string FolderCode = "ti ti-folder-code";
@@ -3795,6 +3803,7 @@ public static class TablerIconConstants
     public const string Home2Filled = "tif tif-home-2";
     public const string HomeBitcoin = "ti ti-home-bitcoin";
     public const string HomeBolt = "ti ti-home-bolt";
+    public const string HomeBox = "ti ti-home-box";
     public const string HomeCancel = "ti ti-home-cancel";
     public const string HomeCheck = "ti ti-home-check";
     public const string HomeCog = "ti ti-home-cog";
@@ -4409,6 +4418,7 @@ public static class TablerIconConstants
     public const string MapPin = "ti ti-map-pin";
     public const string MapPin2 = "ti ti-map-pin-2";
     public const string MapPinBolt = "ti ti-map-pin-bolt";
+    public const string MapPinBox = "ti ti-map-pin-box";
     public const string MapPinCancel = "ti ti-map-pin-cancel";
     public const string MapPinCheck = "ti ti-map-pin-check";
     public const string MapPinCode = "ti ti-map-pin-code";
@@ -4778,6 +4788,8 @@ public static class TablerIconConstants
     public const string MoonWaningGibbous = "ti ti-moon-waning-gibbous";
     public const string MoonWaxingCrescent = "ti ti-moon-waxing-crescent";
     public const string MoonWaxingGibbous = "ti ti-moon-waxing-gibbous";
+    public const string Moonrise = "ti ti-moonrise";
+    public const string Moonset = "ti ti-moonset";
     public const string Moped = "ti ti-moped";
     public const string Mosque = "ti ti-mosque";
     public const string Motorbike = "ti ti-motorbike";
@@ -5891,6 +5903,7 @@ public static class TablerIconConstants
     public const string ShoeOff = "ti ti-shoe-off";
     public const string ShoppingBag = "ti ti-shopping-bag";
     public const string ShoppingBagBolt = "ti ti-shopping-bag-bolt";
+    public const string ShoppingBagBox = "ti ti-shopping-bag-box";
     public const string ShoppingBagCancel = "ti ti-shopping-bag-cancel";
     public const string ShoppingBagCheck = "ti ti-shopping-bag-check";
     public const string ShoppingBagCode = "ti ti-shopping-bag-code";
@@ -5913,6 +5926,7 @@ public static class TablerIconConstants
     public const string ShoppingBagX = "ti ti-shopping-bag-x";
     public const string ShoppingCart = "ti ti-shopping-cart";
     public const string ShoppingCartBolt = "ti ti-shopping-cart-bolt";
+    public const string ShoppingCartBox = "ti ti-shopping-cart-box";
     public const string ShoppingCartCancel = "ti ti-shopping-cart-cancel";
     public const string ShoppingCartCheck = "ti ti-shopping-cart-check";
     public const string ShoppingCartCode = "ti ti-shopping-cart-code";
@@ -6761,7 +6775,9 @@ public static class TablerIconConstants
     public const string TrophyOff = "ti ti-trophy-off";
     public const string Trowel = "ti ti-trowel";
     public const string Truck = "ti ti-truck";
+    public const string TruckBox = "ti ti-truck-box";
     public const string TruckDelivery = "ti ti-truck-delivery";
+    public const string TruckDeliveryBox = "ti ti-truck-delivery-box";
     public const string TruckDeliveryPin = "ti ti-truck-delivery-pin";
     public const string TruckFilled = "tif tif-truck";
     public const string TruckLoading = "ti ti-truck-loading";
@@ -6799,6 +6815,7 @@ public static class TablerIconConstants
     public const string UserAi = "ti ti-user-ai";
     public const string UserBitcoin = "ti ti-user-bitcoin";
     public const string UserBolt = "ti ti-user-bolt";
+    public const string UserBox = "ti ti-user-box";
     public const string UserCancel = "ti ti-user-cancel";
     public const string UserCheck = "ti ti-user-check";
     public const string UserCircle = "ti ti-user-circle";
@@ -6837,6 +6854,7 @@ public static class TablerIconConstants
     public const string Users = "ti ti-users";
     public const string UsersAi = "ti ti-users-ai";
     public const string UsersBolt = "ti ti-users-bolt";
+    public const string UsersBox = "ti ti-users-box";
     public const string UsersCancel = "ti ti-users-cancel";
     public const string UsersCheck = "ti ti-users-check";
     public const string UsersCode = "ti ti-users-code";
