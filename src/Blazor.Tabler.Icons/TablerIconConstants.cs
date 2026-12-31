@@ -74,6 +74,7 @@ public static class TablerIconConstants
     public const string AiAgent = "ti ti-ai-agent";
     public const string AiAgents = "ti ti-ai-agents";
     public const string AiGateway = "ti ti-ai-gateway";
+    public const string AiOff = "ti ti-ai-off";
     public const string AirBalloon = "ti ti-air-balloon";
     public const string AirBalloonFilled = "tif tif-air-balloon";
     public const string AirConditioning = "ti ti-air-conditioning";
@@ -2742,6 +2743,7 @@ public static class TablerIconConstants
     public const string DeviceNintendo = "ti ti-device-nintendo";
     public const string DeviceNintendoOff = "ti ti-device-nintendo-off";
     public const string DeviceProjector = "ti ti-device-projector";
+    public const string DeviceProjectorOff = "ti ti-device-projector-off";
     public const string DeviceRemote = "ti ti-device-remote";
     public const string DeviceRemoteFilled = "tif tif-device-remote";
     public const string DeviceScreen = "ti ti-device-screen";
@@ -3088,6 +3090,7 @@ public static class TablerIconConstants
     public const string EyeglassOff = "ti ti-eyeglass-off";
     public const string FaceId = "ti ti-face-id";
     public const string FaceIdError = "ti ti-face-id-error";
+    public const string FaceIdOff = "ti ti-face-id-off";
     public const string FaceMask = "ti ti-face-mask";
     public const string FaceMaskFilled = "tif tif-face-mask";
     public const string FaceMaskOff = "ti ti-face-mask-off";
@@ -3403,6 +3406,7 @@ public static class TablerIconConstants
     public const string Focus = "ti ti-focus";
     public const string Focus2 = "ti ti-focus-2";
     public const string FocusAuto = "ti ti-focus-auto";
+    public const string FocusAutoOff = "ti ti-focus-auto-off";
     public const string FocusCentered = "ti ti-focus-centered";
     public const string Fold = "ti ti-fold";
     public const string FoldDown = "ti ti-fold-down";
@@ -3567,6 +3571,7 @@ public static class TablerIconConstants
     public const string GolfOff = "ti ti-golf-off";
     public const string Gps = "ti ti-gps";
     public const string GpsFilled = "tif tif-gps";
+    public const string GpsOff = "ti ti-gps-off";
     public const string Gpu = "ti ti-gpu";
     public const string Gpu2 = "ti ti-gpu-2";
     public const string Gradienter = "ti ti-gradienter";
@@ -3630,6 +3635,7 @@ public static class TablerIconConstants
     public const string Haze = "ti ti-haze";
     public const string HazeMoon = "ti ti-haze-moon";
     public const string Hdr = "ti ti-hdr";
+    public const string HdrOff = "ti ti-hdr-off";
     public const string Heading = "ti ti-heading";
     public const string HeadingOff = "ti ti-heading-off";
     public const string Headphones = "ti ti-headphones";
@@ -4267,6 +4273,7 @@ public static class TablerIconConstants
     public const string LivePhotoOff = "ti ti-live-photo-off";
     public const string LiveView = "ti ti-live-view";
     public const string LiveViewFilled = "tif tif-live-view";
+    public const string LiveViewOff = "ti ti-live-view-off";
     public const string LoadBalancer = "ti ti-load-balancer";
     public const string Loader = "ti ti-loader";
     public const string Loader2 = "ti ti-loader-2";
@@ -4587,6 +4594,7 @@ public static class TablerIconConstants
     public const string MessageCancel = "ti ti-message-cancel";
     public const string MessageChatbot = "ti ti-message-chatbot";
     public const string MessageChatbotFilled = "tif tif-message-chatbot";
+    public const string MessageChatbotOff = "ti ti-message-chatbot-off";
     public const string MessageCheck = "ti ti-message-check";
     public const string MessageCircle = "ti ti-message-circle";
     public const string MessageCircle2 = "ti ti-message-circle-2";
@@ -5650,6 +5658,7 @@ public static class TablerIconConstants
     public const string Robot = "ti ti-robot";
     public const string RobotAi = "ti ti-robot-ai";
     public const string RobotFace = "ti ti-robot-face";
+    public const string RobotFaceOff = "ti ti-robot-face-off";
     public const string RobotOff = "ti ti-robot-off";
     public const string RobotUser = "ti ti-robot-user";
     public const string Rocket = "ti ti-rocket";
@@ -5717,6 +5726,7 @@ public static class TablerIconConstants
     public const string RowInsertTop = "ti ti-row-insert-top";
     public const string RowRemove = "ti ti-row-remove";
     public const string Rss = "ti ti-rss";
+    public const string RssOff = "ti ti-rss-off";
     public const string RubberStamp = "ti ti-rubber-stamp";
     public const string RubberStampOff = "ti ti-rubber-stamp-off";
     public const string Rugby = "ti ti-rugby";
@@ -5778,6 +5788,7 @@ public static class TablerIconConstants
     public const string ScreenShare = "ti ti-screen-share";
     public const string ScreenShareOff = "ti ti-screen-share-off";
     public const string Screenshot = "ti ti-screenshot";
+    public const string ScreenshotOff = "ti ti-screenshot-off";
     public const string Scribble = "ti ti-scribble";
     public const string ScribbleOff = "ti ti-scribble-off";
     public const string Script = "ti ti-script";
@@ -6078,7 +6089,9 @@ public static class TablerIconConstants
     public const string Sparkles2Filled = "tif tif-sparkles-2";
     public const string Sparkles2Off = "ti ti-sparkles-2-off";
     public const string SparklesFilled = "tif tif-sparkles";
+    public const string SparklesOff = "ti ti-sparkles-off";
     public const string Speakerphone = "ti ti-speakerphone";
+    public const string SpeakerphoneOff = "ti ti-speakerphone-off";
     public const string Speedboat = "ti ti-speedboat";
     public const string SpeedboatFilled = "tif tif-speedboat";
     public const string Sphere = "ti ti-sphere";
@@ -6600,6 +6613,7 @@ public static class TablerIconConstants
     public const string Terminal2 = "ti ti-terminal-2";
     public const string Terminal2Filled = "tif tif-terminal-2";
     public const string TerminalAi = "ti ti-terminal-ai";
+    public const string TerminalOff = "ti ti-terminal-off";
     public const string TestPipe = "ti ti-test-pipe";
     public const string TestPipe2 = "ti ti-test-pipe-2";
     public const string TestPipe2Filled = "tif tif-test-pipe-2";
@@ -6832,6 +6846,7 @@ public static class TablerIconConstants
     public const string Uranus = "ti ti-uranus";
     public const string Urgent = "ti ti-urgent";
     public const string Usb = "ti ti-usb";
+    public const string UsbOff = "ti ti-usb-off";
     public const string User = "ti ti-user";
     public const string UserAi = "ti ti-user-ai";
     public const string UserBitcoin = "ti ti-user-bitcoin";
@@ -6886,6 +6901,7 @@ public static class TablerIconConstants
     public const string UsersGroup = "ti ti-users-group";
     public const string UsersHeart = "ti ti-users-heart";
     public const string UsersMinus = "ti ti-users-minus";
+    public const string UsersOff = "ti ti-users-off";
     public const string UsersPause = "ti ti-users-pause";
     public const string UsersPin = "ti ti-users-pin";
     public const string UsersPlus = "ti ti-users-plus";
@@ -6958,6 +6974,7 @@ public static class TablerIconConstants
     public const string VocabularyOff = "ti ti-vocabulary-off";
     public const string Voice = "ti ti-voice";
     public const string Voice2 = "ti ti-voice-2";
+    public const string VoiceOff = "ti ti-voice-off";
     public const string Volcano = "ti ti-volcano";
     public const string Volume = "ti ti-volume";
     public const string Volume2 = "ti ti-volume-2";
@@ -7025,6 +7042,7 @@ public static class TablerIconConstants
     public const string WaveSine = "ti ti-wave-sine";
     public const string WaveSquare = "ti ti-wave-square";
     public const string Waveform = "ti ti-waveform";
+    public const string WaveformOff = "ti ti-waveform-off";
     public const string Waves3Down = "ti ti-waves-3-down";
     public const string Waves3Left = "ti ti-waves-3-left";
     public const string Waves3Right = "ti ti-waves-3-right";
